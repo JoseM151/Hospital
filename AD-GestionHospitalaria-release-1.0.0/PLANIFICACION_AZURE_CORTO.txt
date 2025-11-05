@@ -1,0 +1,147 @@
+PLANIFICACION DE IMPLEMENTACION EN AZURE
+Sistema de Gestion Hospitalaria
+
+================================================================================
+PLANIFICACION
+================================================================================
+
+Tema: Computacion en la Nube con Azure
+
+Elementos a implementar:
+- Modelos de Servicio (IaaS, PaaS, SaaS)
+- Microservicios en la Nube
+- Bases de Datos Distribuidas
+- Alta Disponibilidad y Balanceo de Carga
+- Monitoreo y Logs
+
+Tecnologias Usadas - Azure:
+- Azure App Service (PaaS)
+- Azure Application Gateway con WAF
+- Azure Database for MySQL Flexible Server
+- Azure Static Web Apps
+- Azure Key Vault
+- Application Insights
+
+================================================================================
+ACCIONES
+================================================================================
+
+1. Crear Resource Group en Azure Portal
+   - Nombre: hospital-rg
+   - Region: East US
+
+2. Crear Storage Account para logs y backups
+
+3. Crear bases de datos MySQL distribuidas (Central, Guayaquil, Cuenca)
+   - Configurar firewall rules para App Services
+   - Habilitar backup automatico
+
+4. Desplegar microservicios en Azure App Service
+   - api-gateway
+   - auth-service
+   - admin-service
+   - consultas-service
+   - users-service
+   - reports-service
+   - Conexion automatica con GitHub
+
+5. Configurar Azure Application Gateway
+   - WAF para proteccion OWASP
+   - Routing rules para cada servicio
+   - SSL/TLS termination
+
+6. Desplegar frontend en Azure Static Web Apps
+   - Conexion con GitHub
+   - CDN global automatico
+
+7. Configurar monitoreo con Application Insights
+   - Telemetria de aplicaciones
+   - Alertas automaticas
+
+8. Guardar secretos en Azure Key Vault
+   - Credenciales de bases de datos
+   - JWT secrets
+
+================================================================================
+LABORATORIOS
+================================================================================
+
+LABORATORIO 1: Infraestructura Base
+- Crear Resource Group
+- Configurar Storage Account
+- Crear Application Insights
+
+LABORATORIO 2: Microservicios en App Service
+- Build y deployment desde GitHub
+- Configurar variables de entorno
+- Health checks
+
+LABORATORIO 3: Bases de Datos Distribuidas
+- Crear 3 instancias MySQL Flexible
+- Configurar alta disponibilidad
+- Restaurar schemas
+
+LABORATORIO 4: Application Gateway y WAF
+- Configurar routing rules
+- Implementar balanceo de carga
+- Proteccion contra amenazas
+
+LABORATORIO 5: Frontend y CDN
+- Static Web Apps deployment
+- Configuracion de dominio
+- Optimizacion de assets
+
+LABORATORIO 6: Monitoreo Centralizado
+- Application Insights integration
+- Dashboards y alertas
+- Log Analytics
+
+================================================================================
+COSTOS ESTIMADOS
+================================================================================
+
+Modelo PaaS con App Service (RECOMENDADO):
+
+Servicio                                Costo Mensual USD
+Azure App Service (6 servicios)         $30
+Application Gateway WAF v2              $90
+Azure MySQL Flexible (3x)               $30
+Static Web Apps                         $10
+Application Insights                    $2
+Storage y misc                          $2
+TOTAL                                   $164/mes
+
+Comparado con IaaS: $330/mes
+Ahorro: 50% aprox.
+
+================================================================================
+VENTAJAS DEL ENFOQUE PAAS
+================================================================================
+
+- Configuracion web-based sin CLI avanzado
+- Deployment automatico desde GitHub
+- Auto-escalado sin configuracion manual
+- Seguridad enterprise incorporada
+- Menor costo operativo
+- Tiempo de implementacion reducido
+
+================================================================================
+CONCLUSION
+================================================================================
+
+Se recomienda implementar el Sistema de Gestion Hospitalaria en Azure 
+usando servicios PaaS para facilitar el deployment y mantenimiento.
+
+Tiempo estimado: 1-2 semanas
+Costo estimado: $150-165 USD/mes
+Enfoque: Principalmente PaaS con Azure App Service
+
+Equipo:
+- Johan Rodriguez
+- Angel Ayuquina
+- Sebastian Ortiz
+- Jose Manzano
+
+================================================================================
+
+
